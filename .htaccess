@@ -1,0 +1,42 @@
+Options +FollowSymLinks 
+RewriteEngine on 
+
+#TODO: AddOutputFilterByType DEFLATE text/html text/plain text/xml
+
+#Redirect non-www to www
+RewriteCond %{HTTP_HOST} ^lmnopapers.com [NC] 
+RewriteRule ^(.*)$ http://www.lmnopapers.com/$1 [L,R=301] 
+
+RewriteRule ^sitemap.xml$ sitemap.xml.php
+RewriteRule ^robots.txt$ robots.txt.php 
+RewriteRule ^lmnopapers.vcf$ vcard.vcf.php 
+RewriteRule ^about(/)?$ /about.php
+RewriteRule ^contact(/)?$ /contact.php
+RewriteRule ^faq(/)?$ /faq.php
+RewriteRule ^terms(/)?$ /terms.php
+RewriteRule ^map(/)?$ /map.php
+RewriteRule ^privacy(/)?$ /privacy.php
+RewriteRule ^designs(/)?$ /designs.php
+RewriteRule ^designs/christmas-cards(/)?$ /designs-christmas-cards.php
+RewriteRule ^products/ch52v(/)?$ /products-ch52v.php
+RewriteRule ^sitemap(/)?$ /sitemap.php
+
+# legacy pages
+
+# send webmail to purecreate
+#Redirect 301 ^webmail(/)?$ http://www.purecreate.net/webmail
+
+#Errors
+ErrorDocument 404 /404.php
+ErrorDocument 400 /error.php
+ErrorDocument 401 /error.php
+ErrorDocument 403 /error.php
+ErrorDocument 405 /error.php
+ErrorDocument 406 /error.php
+ErrorDocument 409 /error.php
+ErrorDocument 413 /error.php
+ErrorDocument 414 /error.php
+ErrorDocument 500 /error.php
+ErrorDocument 501 /error.php
+
+AddHandler php5-script .php

@@ -1,0 +1,56 @@
+/* */
+@import url(reset.css);
+@import url(holygrail.css);
+
+a img { border:0; }
+a  { text-decoration:none; color:#000; }
+a:link  { text-decoration:none; }
+a:hover { text-decoration:underline; }
+ol, ul { list-style:none; }
+
+body { font:11px/24px Arial,Geneva,Helvetica,sans-serif; background:#00aeef url(../images/blue-polka-dots.gif) 17px 5px; }
+
+h1, h2, h3, h4, h5, h6 { color:#00aeef; }
+h1 a, h2 a, h3 a, h4 a, h5 a, h6 a { color:#00aeef; }
+
+#wrapper { /*width:960px;*/ margin:0 auto; /* border-left:3px solid #00aeef;  border-right:3px solid #00aeef; */ }
+#header_container { margin:0 0 1em; /*height:130px; overflow:hidden;*/ color:#fff; }
+#header { /*width:960px;*/ margin:0 auto; /* height:130px; overflow:hidden; */ }
+#content_container { background-color:#fff; }
+#footer_container { /*width:960px;*/ margin:0 auto; padding:0 12px; clear:both; background:#00aeef /*url(../images/footer-background.gif);*/ }
+
+a.sitecredit { display:block; width:24px; height:0; margin:0; padding:24px 0 0 0; background:url(http://themes.goa1web.com/global/icons/a1-white.png) no-repeat bottom right; overflow:hidden; position:relative; top:-2px; right:0px; float:right; }
+
+/*#starburst { position:relative; top:0px; left:10px;  z-index:100; }*/
+
+.clear { clear:both; }
+.col2 h2o { clear:left; }
+
+.top-nav li { background:#00aeef;}
+.top-nav li a { color:#fff;}
+
+.right-nav li { text-align:center; margin: 0 0 2px; }
+.left-nav li { line-height:1.4em; /*margin: 0 0 2px;*/ padding: 0 0 0 1em;   }
+
+.blue-nav li { background:#00aeef; }
+.blue-nav li a { color:#fff;}
+
+.col2 h2, .col3 h2 { color:#00aeef; text-transform:uppercase; }
+
+ol.decimal { list-style-type:decimal;  }
+ol.decimal li { margin-left:2em;  }
+
+table { width:100%; }
+table.grid tr td { text-align:center; padding:0 0 3em; }
+table.grid tr td { line-height:1.1; text-align:center; }
+
+.breadcrumbs li { display:inline; }
+
+h1 { font-size: 1.5em;}
+h2 { font-size: 1.3em;}
+
+#content  img {    border: 2px solid #aaa;
+   -moz-box-shadow: 3px 3px 6px #999;
+   -moz-border-radius-bottomright: 3px;
+   -webkit-box-shadow: 3px 3px 6px #999;
+   -webkit-border-bottom-right-radius: 3px; }

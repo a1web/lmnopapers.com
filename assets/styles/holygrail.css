@@ -1,0 +1,363 @@
+* { margin:0; padding:0; }
+
+/* Stick Footer on bottom */
+html,
+body { height:100%; border:0;			/* This removes the border around the viewport in old versions of IE */
+width:100%;
+min-width:950px;		/* Minimum width of layout - remove line if not required */
+				/* The min-width property does not work in old versions of Internet Explorer */ }
+#wrapper { min-height:100%; position:relative; height:100%; /*Height fix for IE 6 and IE 5.5 */ }
+/*#footer { position:absolute; bottom:0; width:100%; }*/
+/* End Stick Footer on bottom */
+
+#wrapper { width:950px; margin:0 auto; background:#fff; overflow:hidden; }
+
+/* Start of 100% Full-width One-Column Column CSS */
+.columns-full .container1 {
+	float:left;
+	width:100%;
+	position:relative;
+	/*right:20%;*/
+}
+.columns-full .col1 {
+	float:left;
+	width:96%;
+	position:relative;
+	left:2%;
+	overflow:hidden;
+}
+/* End of 100% Full-width One-Column Column CSS */
+
+/* Start of 50% Two-Column Column CSS */
+.columns-halves .container2 {
+	clear:left;
+	float:left;
+	width:100%;
+	overflow:hidden;
+}
+.columns-halves .container1 {
+	float:left;
+	width:100%;
+	position:relative;
+	right:50%;
+}
+.columns-halves .col1 {
+	float:left;
+	width:46%;
+	position:relative;
+	left:52%;
+	overflow:hidden;
+}
+.columns-halves .col2 {
+	float:left;
+	width:46%;
+	position:relative;
+	left:56%;
+	overflow:hidden;
+}
+/* End of 50% Two-Column Column CSS */
+
+/* Start of 33% Three-Column Column CSS */
+.columns-thirds .container3 {
+	clear:left;
+	float:left;
+	width:100%;
+	overflow:hidden;
+}
+.columns-thirds .container2 {
+	clear:left;
+	float:left;
+	width:100%;
+	position:relative;
+	right:33.333%;
+}
+.columns-thirds .container1 {
+	float:left;
+	width:100%;
+	position:relative;
+	right:33.33%;
+}
+.columns-thirds .col1 {
+	float:left;
+	width:29.33%;
+	position:relative;
+	left:68.67%;
+	overflow:hidden;
+}
+.columns-thirds .col2 {
+	float:left;
+	width:29.33%;
+	position:relative;
+	left:72.67%;
+	overflow:hidden;
+}
+.columns-thirds .col3 {
+	float:left;
+	width:29.33%;
+	position:relative;
+	left:76.67%;
+	overflow:hidden;
+}
+/* End of 33% Three-Column Column CSS */
+
+/* Start of 25% Four-Column Column CSS */
+.columns-forths .container4 {
+	clear:left;
+	float:left;
+	width:100%;
+	overflow:hidden;
+}
+.columns-forths .container3 {
+	clear:left;
+	float:left;
+	width:100%;
+	position:relative;
+	right:25%;
+}
+.columns-forths .container2 {
+	clear:left;
+	float:left;
+	width:100%;
+	position:relative;
+	right:25%;
+}
+.columns-forths .container1 {
+	float:left;
+	width:100%;
+	position:relative;
+	right:25%;
+}
+.columns-forths .col1 {
+	float:left;
+	width:21%;
+	position:relative;
+	left:77%;
+	overflow:hidden;
+}
+.columns-forths .col2 {
+	float:left;
+	width:21%;
+	position:relative;
+	left:81%;
+	overflow:hidden;
+}
+.columns-forths .col3 {
+	float:left;
+	width:21%;
+	position:relative;
+	left:85%;
+	overflow:hidden;
+}
+.columns-forths .col4 {
+	float:left;
+	width:21%;
+	position:relative;
+	left:89%;
+	overflow:hidden;
+}
+/* End of 25% Four-Column Column CSS */
+
+/* Start of 20% Five-Column Column CSS */
+.columns-fifths .container5 {
+	clear:left;
+	float:left;
+	width:100%;
+	overflow:hidden;
+}
+.columns-fifths .container4 {
+	clear:left;
+	float:left;
+	width:100%;
+	position:relative;
+	right:20%;
+}
+.columns-fifths .container3 {
+	clear:left;
+	float:left;
+	width:100%;
+	position:relative;
+	right:20%;
+}
+.columns-fifths .container2 {
+	clear:left;
+	float:left;
+	width:100%;
+	position:relative;
+	right:20%;
+}
+.columns-fifths .container1 {
+	float:left;
+	width:100%;
+	position:relative;
+	right:20%;
+}
+.columns-fifths .col1 {
+	float:left;
+	width:16%;
+	position:relative;
+	left:82%;
+	overflow:hidden;
+}
+.columns-fifths .col2 {
+	float:left;
+	width:16%;
+	position:relative;
+	left:86%;
+	overflow:hidden;
+}
+.columns-fifths .col3 {
+	float:left;
+	width:16%;
+	position:relative;
+	left:90%;
+	overflow:hidden;
+}
+.columns-fifths .col4 {
+	float:left;
+	width:16%;
+	position:relative;
+	left:94%;
+	overflow:hidden;
+}
+.columns-fifths .col5 {
+	float:left;
+	width:16%;
+	position:relative;
+	left:98%;
+	overflow:hidden;
+}
+/* End of 20% Five-Column Column CSS */
+
+/* Start of SEO 3-1-2 Three-Column Column CSS */
+.colmask {
+	position:relative;	/* This fixes the IE7 overflow hidden bug */
+	clear:both;
+	float:left;
+	width:100%;			/* width of whole page */
+	overflow:hidden;		/* This chops off any overhanging divs */
+}
+/* common column settings */
+.colright,
+.colmid,
+.colleft {
+	float:left;
+	width:100%;			/* width of page */
+	position:relative;
+}
+.col1,
+.col2,
+.col3 {
+	float:left;
+	position:relative;
+	padding:0 0 1em 0;	/* no left and right padding on columns, we just make them narrower instead 
+					only padding top and bottom is included here, make it whatever value you need */
+	/* overflow:hidden; */ 
+}
+/* 3 Column settings */
+.threecol {
+	/* background:#fff689;		right column background colour */
+}
+.threecol .colmid {
+	right:25%;			/* width of the right column */
+	/* background:#89ffa2;		center column background colour */
+}
+.threecol .colleft {
+	right:50%;			/* width of the middle column */
+	/* background:#b2f0f9;	left column background colour */
+}
+.threecol .col1 {
+	width:46%;			/* width of center column content (column width minus padding on either side) */
+	left:102%;			/* 100% plus left padding of center column */
+}
+.threecol .col2 {
+	width:21%;			/* Width of left column content (column width minus padding on either side) */
+	left:31%;			/* width of (right column) plus (center column left and right padding) plus (left column left padding) */
+}
+.threecol .col3 {
+	width:21%;			/* Width of right column content (column width minus padding on either side) */
+	left:85%;			/* Please make note of the brackets here:
+					(100% - left column width) plus (center column left and right padding) plus (left column left and right padding) plus (right column left padding) */
+}
+
+/* 3 Column blog style settings */
+.blogstyle {
+	/* background:#fff689;		right column background colour */
+}
+.blogstyle .colmid {
+	right:25%;			/* width of the right column */
+	/* background:#b2f0f9;	center column background colour */
+}
+.blogstyle .colleft {
+	right:25%;			/* width of the middle column */
+	/* background:#89ffa2;		left column background colour */
+}
+.blogstyle .col1 {
+	width:46%;			/* width of center column content (column width minus padding on either side) */
+	left:52%;			/* 100% plus left padding of center column */
+}
+.blogstyle .col2 {
+	width:21%;			/* Width of left column content (column width minus padding on either side) */
+	left:56%;			/* width of (right column) plus (center column left and right padding) plus (left column left padding) */
+}
+.blogstyle .col3 {
+	width:21%;			/* Width of right column content (column width minus padding on either side) */
+	left:60%;			/* Please make note of the brackets here:
+					(100% - left column width) plus (center column left and right padding) plus (left column left and right padding) plus (right column left padding) */
+}
+/* 2 Column (left menu) settings */
+.leftmenu {
+	/* background:#89ffa2;		right column background colour */
+}
+.leftmenu .colleft {
+	right:75%;			/* right column width */
+	/* background:#b2f0f9;	left column background colour */
+}
+.leftmenu .col1 {
+	width:71%;			/* right column content width */
+	left:102%;			/* 100% plus left column left padding */
+}
+.leftmenu .col2 {
+	width:21%;			/* left column content width (column width minus left and right padding) */
+	left:6%;			/* (right column left and right padding) plus (left column left padding) */
+}
+/* 2 Column (right menu) settings */
+.rightmenu {
+	/* background:#b2f0f9;		right column background colour */
+}
+.rightmenu .colleft {
+	right:25%;			/* right column width */
+	/* background:#89ffa2;		left column background colour */
+}
+.rightmenu .col1 {
+	width:71%;			/* left column content width (left column width minus left and right padding) */
+	left:27%;			/* (right column width) plus (left column left padding) */
+}
+.rightmenu .col2 {
+	width:21%;			/* right column content width (right column width minus left and right padding) */
+	left:31%;			/* (right column width) plus (left column left and right padding) plus (right column left padding) */
+}
+/* 2 Column (double page) settings */
+.doublepage {
+	/* background:#b2f0f9;		right column background colour */
+}
+.doublepage .colleft {
+	right:50%;			/* right column width */
+	/* background:#89ffa2;		left column background colour */
+}
+.doublepage .col1 {
+	width:46%;			/* left column content width (column width minus left and right padding) */
+	left:52%;			/* right column width plus left column left padding */
+}
+.doublepage .col2 {
+	width:46%;			/* right column content width (column width minus left and right padding) */
+	left:56%;			/* (right column width) plus (left column left and right padding) plus (right column left padding) */
+}
+
+/* Full width settings */
+.fullwidth{
+	background:#fff;		/* page background colour */
+}
+.fullwidth .col1 {
+	width:96%;			/* page width minus left and right padding */
+	left:2%;			/* page left padding */
+}
